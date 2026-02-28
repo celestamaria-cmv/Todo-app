@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+ 
+  background: 
+    linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+    url('./assets/a_seamless_light_background_illustration_features.png') no-repeat center center;
+
+  background-size: cover;
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: 'Lato', sans-serif;
+  }
+
+
+h1 {
+  font-size: 48px;          
+  font-weight: 700;          
+  color: #0b0602;          
+  margin-bottom: 30px;      
+  letter-spacing: 2px;     
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.2); 
+}
+
+p{
+  font-family: 'Montserrat', sans-serif;  
+  font-size: 22px;                         
+  font-weight: 500;                       
+  color: #444;                            
+  margin-bottom: 30px;                    
+  letter-spacing: 1.2px;                   
+  line-height: 1.5;                       
+  font-style: italic;                       
+  text-transform: capitalize;              
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1); 
+  }
+
+
+input {
+  padding: 10px;
+  width: 200px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+}
+
+button.add-btn {
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: none;
+  background-color: #afaa4c;
+  color: white;
+  cursor: pointer;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  background-color: #f4f4f4;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+button.delete-btn {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 3px;
+  background-color: #f44336;
+  color: white;
+  cursor: pointer;
+}
